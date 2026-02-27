@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light;
+  --page-bg: linear-gradient(180deg, #fdfdfd 0%, #f4f6fb 55%, #edf1f6 100%);
+  --card-bg: #ffffff;
+  --border: #e4e7ec;
+  --text: #0f172a;
+  --muted: #475569;
+  --shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.dark {
+  color-scheme: dark;
+  --page-bg: linear-gradient(180deg, #020617 0%, #0f172a 60%, #111827 100%);
+  --card-bg: #0f172a;
+  --border: rgba(148, 163, 184, 0.25);
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --shadow: 0 25px 45px rgba(2, 6, 23, 0.65);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-image: var(--page-bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  transition: background-image 0.4s ease, color 0.2s ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.surface-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.surface-card--muted {
+  background: #fdfbff;
+}
+
+.dark .surface-card--muted {
+  background: rgba(248, 250, 252, 0.05);
+}
